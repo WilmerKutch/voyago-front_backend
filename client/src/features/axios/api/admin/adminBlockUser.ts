@@ -3,9 +3,7 @@ import BASE_URL,{urls} from "../../../../config";
 
 
 
-// interface UserId {
-//     userId: string;
-// }
+
 
 export const BlockUser = async (userId : any)=>{
     try{
