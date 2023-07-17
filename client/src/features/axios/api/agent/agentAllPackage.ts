@@ -6,7 +6,7 @@ const api = agentSetupAxiosInterceptors();
 export const agentAllPackage = async () => {
   try {
     const config: AxiosRequestConfig = {
-      url: BASE_URL + urls.AGENT_GET_ALL_PACKAGES,
+      url: BASE_URL + urls.AGENT_GET_ALL_PACKAGES ,
       method: "get",
     };
     const response = await api(config);
